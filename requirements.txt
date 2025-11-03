@@ -1,0 +1,9 @@
+flask
+colorama
+pefile
+python-magic-bin
+yara-python
+requests
+fpdf2
+matplotlib
+scapy

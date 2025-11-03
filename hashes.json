@@ -1,0 +1,108 @@
+{
+    "C:\\Users\\zerozone\\Desktop\\malware\\Sample-Lab-3-1\\Sample-Lab-3-1-1": {
+        "static_report": {
+            "file_path": "C:\\Users\\zerozone\\Desktop\\malware\\Sample-Lab-3-1\\Sample-Lab-3-1-1",
+            "exists": true,
+            "hashes": {
+                "md5": "4ef8cc26f6f5c8de7263582a6a434843",
+                "sha1": "1e0d850a479c84c2ffc1d67a7cd9731555dac09a",
+                "sha256": "49710c529a02de0beb19281369ff908e5c3708ad9ea92c7eb52d866d1c7ad929"
+            },
+            "file_type": "PE32 executable (console) Intel 80386, for MS Windows",
+            "overall_entropy": 6.2427,
+            "total_strings": 860,
+            "suspicious_strings": [
+                "WriteFile",
+                "LoadLibraryExW",
+                "Hello Malwares"
+            ],
+            "packed_upx": false,
+            "installer_signatures": [
+                "NSIS"
+            ],
+            "pe_header_info": {},
+            "malware_likelihood": "Low"
+        },
+        "vt_report": {
+            "sha256": "49710c529a02de0beb19281369ff908e5c3708ad9ea92c7eb52d866d1c7ad929",
+            "detection_stats": {
+                "malicious": 33,
+                "suspicious": 0,
+                "undetected": 38,
+                "harmless": 0,
+                "timeout": 0,
+                "confirmed-timeout": 0,
+                "failure": 1,
+                "type-unsupported": 4
+            }
+        }
+    },
+    "C:\\Users\\zerozone\\Downloads\\git.exe": {
+        "static_report": {
+            "file_path": "C:\\Users\\zerozone\\Downloads\\git.exe",
+            "exists": true,
+            "hashes": {
+                "md5": "cd1262445f3cf6fbca53192b68cb57a0",
+                "sha1": "6c195540258b322f5a534798166bfb27721e379b",
+                "sha256": "47fe1d46dbb7111f6693b04a8bd95fc869ce2062df7b4822b52849548fb457e4"
+            },
+            "file_type": "PE32 executable (GUI) Intel 80386, for MS Windows",
+            "overall_entropy": 7.9992,
+            "total_strings": 852453,
+            "suspicious_strings": [
+                "ReadFile",
+                "LoadLibraryA",
+                "LoadLibraryExW",
+                "VirtualAlloc",
+                "LoadLibraryW",
+                "DeleteFileW",
+                "WriteFile",
+                "LookupPrivilegeValueW",
+                "OpenProcessToken",
+                "        <dpiAware xmlns=\"http://schemas.microsoft.com/SMI/2005/WindowsSettings\">true</dpiAware>",
+                "qWmIcBdr",
+                "2http://crl.comodoca.com/AAACertificateServices.crl06",
+                "0http://crl.comodo.net/AAACertificateServices.crl0",
+                "2http://crl.comodoca.com/AAACertificateServices.crl04",
+                "http://ocsp.comodoca.com0",
+                ":http://crl.sectigo.com/SectigoPublicCodeSigningRootR46.crl0{",
+                ":http://crt.sectigo.com/SectigoPublicCodeSigningRootR46.p7c0#",
+                "http://ocsp.sectigo.com0",
+                "https://sectigo.com/CPS0",
+                "8http://crl.sectigo.com/SectigoPublicCodeSigningCAR36.crl0y",
+                "8http://crt.sectigo.com/SectigoPublicCodeSigningCAR36.crt0#",
+                "http://ocsp.sectigo.com0",
+                "https://sectigo.com/CPS0",
+                "9http://crl.sectigo.com/SectigoPublicTimeStampingCAR36.crl0z",
+                "9http://crt.sectigo.com/SectigoPublicTimeStampingCAR36.crt0#",
+                "http://ocsp.sectigo.com0",
+                ";http://crl.sectigo.com/SectigoPublicTimeStampingRootR46.crl0|",
+                ";http://crt.sectigo.com/SectigoPublicTimeStampingRootR46.p7c0#",
+                "http://ocsp.sectigo.com0",
+                "?http://crl.usertrust.com/USERTrustRSACertificationAuthority.crl05",
+                "http://ocsp.usertrust.com0",
+                "For more detailed information, please visit https://jrsoftware.org/ishelp/index.php?topic=setupcmdline"
+            ],
+            "packed_upx": false,
+            "installer_signatures": [
+                "Inno Setup",
+                "NSIS"
+            ],
+            "pe_header_info": {},
+            "malware_likelihood": "Suspicious"
+        },
+        "vt_report": {
+            "sha256": "47fe1d46dbb7111f6693b04a8bd95fc869ce2062df7b4822b52849548fb457e4",
+            "detection_stats": {
+                "malicious": 0,
+                "suspicious": 0,
+                "undetected": 71,
+                "harmless": 0,
+                "timeout": 0,
+                "confirmed-timeout": 0,
+                "failure": 0,
+                "type-unsupported": 5
+            }
+        }
+    }
+}

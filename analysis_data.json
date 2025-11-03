@@ -1,0 +1,338 @@
+{
+    "58898bd42c5bd3bf9b1389f0eee5b39cd59180e8370eb9ea838a0b327bd6fe47": {
+        "static_report": {
+            "exists": true,
+            "hashes": {
+                "md5": "bb7425b82141a1c0f7d60e5106676bb1",
+                "sha1": "9dce39ac1bd36d877fdb0025ee88fdaff0627cdb",
+                "sha256": "58898bd42c5bd3bf9b1389f0eee5b39cd59180e8370eb9ea838a0b327bd6fe47"
+            },
+            "file_type": "PE32 executable (console) Intel 80386, for MS Windows",
+            "file_size": 16384,
+            "overall_entropy": 1.9538003893473852,
+            "total_strings": 71,
+            "suspicious_strings": [],
+            "pe_header_info": {
+                "is_pe": true,
+                "file_type_pe": "PE",
+                "machine": "IMAGE_FILE_MACHINE_I386",
+                "subsystem": "IMAGE_SUBSYSTEM_WINDOWS_CUI",
+                "timestamp": "2010-12-19 08:16:19",
+                "entry_point": "0x1820",
+                "image_base": "0x400000",
+                "number_of_sections": 3,
+                "sections": [
+                    {
+                        "name": ".text",
+                        "virtual_address": "0x1000",
+                        "virtual_size": "0x970",
+                        "raw_size": "0x1000",
+                        "entropy": 4.450864635692282
+                    },
+                    {
+                        "name": ".rdata",
+                        "virtual_address": "0x2000",
+                        "virtual_size": "0x2b2",
+                        "raw_size": "0x1000",
+                        "entropy": 1.1324520553698394
+                    },
+                    {
+                        "name": ".data",
+                        "virtual_address": "0x3000",
+                        "virtual_size": "0xfc",
+                        "raw_size": "0x1000",
+                        "entropy": 0.4388540058092101
+                    }
+                ],
+                "suspicious_sections": [
+                    ".text",
+                    ".data"
+                ],
+                "anomalies": [],
+                "imports": [
+                    "KERNEL32.dll!CloseHandle",
+                    "KERNEL32.dll!UnmapViewOfFile",
+                    "KERNEL32.dll!IsBadReadPtr",
+                    "KERNEL32.dll!MapViewOfFile",
+                    "KERNEL32.dll!CreateFileMappingA",
+                    "KERNEL32.dll!CreateFileA",
+                    "KERNEL32.dll!FindClose",
+                    "KERNEL32.dll!FindNextFileA",
+                    "KERNEL32.dll!FindFirstFileA",
+                    "KERNEL32.dll!CopyFileA",
+                    "MSVCRT.dll!malloc",
+                    "MSVCRT.dll!exit",
+                    "MSVCRT.dll!_exit",
+                    "MSVCRT.dll!_XcptFilter",
+                    "MSVCRT.dll!__p___initenv",
+                    "MSVCRT.dll!__getmainargs",
+                    "MSVCRT.dll!_initterm",
+                    "MSVCRT.dll!__setusermatherr",
+                    "MSVCRT.dll!_adjust_fdiv",
+                    "MSVCRT.dll!__p__commode",
+                    "MSVCRT.dll!__p__fmode",
+                    "MSVCRT.dll!__set_app_type",
+                    "MSVCRT.dll!_except_handler3",
+                    "MSVCRT.dll!_controlfp",
+                    "MSVCRT.dll!_stricmp"
+                ],
+                "digital_signature": "No",
+                "imphash": "2b5f75aa75c57ed7c68f7be490d63605"
+            },
+            "suspicious_sections": [
+                ".text",
+                ".data"
+            ],
+            "yara_matches": [],
+            "installer_signatures": [
+                "None detected"
+            ],
+            "packer_type": "None detected",
+            "digital_signature": "No",
+            "original_filename": "Lab01-01.exe",
+            "file_path": "C:\\Users\\zerozone\\AppData\\Local\\Temp\\ZeroZoneUploads\\daa1f9d4-f615-4aaa-b4d3-23e9b10730a5\\Lab01-01.exe"
+        },
+        "vt_report": {
+            "sha256": "58898bd42c5bd3bf9b1389f0eee5b39cd59180e8370eb9ea838a0b327bd6fe47",
+            "detection_stats": {
+                "malicious": 57,
+                "suspicious": 0,
+                "undetected": 15,
+                "harmless": 0,
+                "timeout": 0,
+                "confirmed-timeout": 0,
+                "failure": 0,
+                "type-unsupported": 4
+            }
+        },
+        "dynamic_report": {
+            "notes": "Dynamic analysis performed in isolated environment (Npcap capture: failed).",
+            "process_behavior": [
+                "Process exited with code 0"
+            ],
+            "file_system_changes": {
+                "created_files": [
+                    "C:\\Users\\zerozone\\AppData\\Local\\Temp\\~res-x64.txt",
+                    "C:\\Users\\zerozone\\AppData\\Local\\Temp\\~res-x64_0000.txt",
+                    "C:\\Users\\zerozone\\AppData\\Local\\Temp\\ZeroZoneUploads\\tmpsu6xenoe\\capture.pcap",
+                    "C:\\Users\\zerozone\\AppData\\Local\\Temp\\ZeroZoneUploads\\tmpsu6xenoe\\reg_changes.txt"
+                ],
+                "modified_files": [
+                    "C:\\ProgramData\\Microsoft\\Diagnosis\\EventStore.db",
+                    "C:\\ProgramData\\Microsoft\\Diagnosis\\EventStore.db-shm",
+                    "C:\\ProgramData\\Microsoft\\Diagnosis\\EventStore.db-wal",
+                    "C:\\ProgramData\\Microsoft\\Diagnosis\\TenantStorage\\P-ARIA\\EventStore.db-shm",
+                    "C:\\ProgramData\\Microsoft\\Diagnosis\\TenantStorage\\P-ARIA\\EventStore.db-wal",
+                    "C:\\ProgramData\\Microsoft\\Windows\\wfp\\wfpdiag.etl",
+                    "C:\\ProgramData\\Microsoft\\Windows Defender\\Scans\\DefenderEcsCache.bin64",
+                    "C:\\Windows\\System32\\LogFiles\\WMI\\NetCore.etl",
+                    "C:\\Windows\\System32\\SleepStudy\\ScreenOn\\ScreenOnPowerStudyTraceSession-2025-09-15-08-47-55.etl",
+                    "C:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-AppXDeployment%4Operational.evtx",
+                    "C:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-DeviceSetupManager%4Admin.evtx",
+                    "C:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-Diagnosis-DPS%4Operational.evtx",
+                    "C:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-LiveId%4Operational.evtx",
+                    "C:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-PushNotification-Platform%4Operational.evtx",
+                    "C:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-WMI-Activity%4Operational.evtx",
+                    "C:\\Windows\\System32\\winevt\\Logs\\Security.evtx"
+                ],
+                "deleted_files": []
+            },
+            "registry_changes": {
+                "new_keys": []
+            },
+            "network_activity": {
+                "connections": []
+            }
+        },
+        "verdict_score": 6,
+        "verdict": "Suspicious",
+        "confidence": 60,
+        "rationale": [
+            "Missing/Invalid signature (+2): No Authenticode present",
+            "VT malicious >=5 (+4): 57"
+        ],
+        "indicator_breakdown": [
+            {
+                "indicator": "Missing/Invalid signature",
+                "weight": 2,
+                "evidence": "No Authenticode present"
+            },
+            {
+                "indicator": "VT malicious >=5",
+                "weight": 4,
+                "evidence": 57
+            }
+        ]
+    },
+    "8bcbe24949951d8aae6018b87b5ca799efe47aeb623e6e5d3665814c6d59aeae": {
+        "static_report": {
+            "exists": true,
+            "hashes": {
+                "md5": "ae4ca70697df5506bc610172cfc288e7",
+                "sha1": "31e8a82e497058ff14049cf283b337ec51504819",
+                "sha256": "8bcbe24949951d8aae6018b87b5ca799efe47aeb623e6e5d3665814c6d59aeae"
+            },
+            "file_type": "PE32 executable (console) Intel 80386, for MS Windows",
+            "file_size": 16384,
+            "overall_entropy": 0.9519714227055089,
+            "total_strings": 58,
+            "suspicious_strings": [
+                "CreateMutexA",
+                "http://www.malwareanalysisbook.com"
+            ],
+            "pe_header_info": {
+                "is_pe": true,
+                "file_type_pe": "PE",
+                "machine": "IMAGE_FILE_MACHINE_I386",
+                "subsystem": "IMAGE_SUBSYSTEM_WINDOWS_CUI",
+                "timestamp": "2011-01-19 08:10:41",
+                "entry_point": "0x1190",
+                "image_base": "0x400000",
+                "number_of_sections": 3,
+                "sections": [
+                    {
+                        "name": ".text",
+                        "virtual_address": "0x1000",
+                        "virtual_size": "0x2dc",
+                        "raw_size": "0x1000",
+                        "entropy": 1.3848100785325594
+                    },
+                    {
+                        "name": ".rdata",
+                        "virtual_address": "0x2000",
+                        "virtual_size": "0x372",
+                        "raw_size": "0x1000",
+                        "entropy": 1.1708752945200607
+                    },
+                    {
+                        "name": ".data",
+                        "virtual_address": "0x3000",
+                        "virtual_size": "0x8c",
+                        "raw_size": "0x1000",
+                        "entropy": 0.2379651410977898
+                    }
+                ],
+                "suspicious_sections": [
+                    ".text",
+                    ".data"
+                ],
+                "anomalies": [],
+                "imports": [
+                    "KERNEL32.DLL!SystemTimeToFileTime",
+                    "KERNEL32.DLL!GetModuleFileNameA",
+                    "KERNEL32.DLL!CreateWaitableTimerA",
+                    "KERNEL32.DLL!ExitProcess",
+                    "KERNEL32.DLL!OpenMutexA",
+                    "KERNEL32.DLL!SetWaitableTimer",
+                    "KERNEL32.DLL!WaitForSingleObject",
+                    "KERNEL32.DLL!CreateMutexA",
+                    "KERNEL32.DLL!CreateThread",
+                    "ADVAPI32.dll!CreateServiceA",
+                    "ADVAPI32.dll!StartServiceCtrlDispatcherA",
+                    "ADVAPI32.dll!OpenSCManagerA",
+                    "MSVCRT.dll!_exit",
+                    "MSVCRT.dll!_XcptFilter",
+                    "MSVCRT.dll!exit",
+                    "MSVCRT.dll!__p___initenv",
+                    "MSVCRT.dll!__getmainargs",
+                    "MSVCRT.dll!_initterm",
+                    "MSVCRT.dll!__setusermatherr",
+                    "MSVCRT.dll!_adjust_fdiv",
+                    "MSVCRT.dll!__p__commode",
+                    "MSVCRT.dll!__p__fmode",
+                    "MSVCRT.dll!__set_app_type",
+                    "MSVCRT.dll!_except_handler3",
+                    "MSVCRT.dll!_controlfp",
+                    "WININET.dll!InternetOpenUrlA",
+                    "WININET.dll!InternetOpenA"
+                ],
+                "digital_signature": "No",
+                "imphash": "546068cc295ad7d6b32786401b41bdb8"
+            },
+            "suspicious_sections": [
+                ".text",
+                ".data"
+            ],
+            "yara_matches": [],
+            "installer_signatures": [
+                "None detected"
+            ],
+            "packer_type": "None detected",
+            "digital_signature": "No",
+            "original_filename": "Lab01-02unpacked.exe",
+            "file_path": "C:\\Users\\zerozone\\AppData\\Local\\Temp\\ZeroZoneUploads\\234de9d0-7585-4c81-984c-3cde3da46dd0\\Lab01-02unpacked.exe"
+        },
+        "vt_report": {
+            "sha256": "8bcbe24949951d8aae6018b87b5ca799efe47aeb623e6e5d3665814c6d59aeae",
+            "detection_stats": {
+                "malicious": 55,
+                "suspicious": 0,
+                "undetected": 17,
+                "harmless": 0,
+                "timeout": 0,
+                "confirmed-timeout": 0,
+                "failure": 0,
+                "type-unsupported": 4
+            }
+        },
+        "dynamic_report": {
+            "notes": "Dynamic analysis performed in isolated environment (Npcap capture: failed).",
+            "process_behavior": [
+                "Process exited with code 0"
+            ],
+            "file_system_changes": {
+                "created_files": [
+                    "C:\\Users\\zerozone\\AppData\\Local\\Temp\\ZeroZoneUploads\\tmp_exkgjv7\\capture.pcap",
+                    "C:\\Users\\zerozone\\AppData\\Local\\Temp\\ZeroZoneUploads\\tmp_exkgjv7\\reg_changes.txt"
+                ],
+                "modified_files": [
+                    "C:\\ProgramData\\Microsoft\\Windows\\wfp\\wfpdiag.etl",
+                    "C:\\ProgramData\\Microsoft\\Windows Defender\\Scans\\mpenginedb.db",
+                    "C:\\ProgramData\\Microsoft\\Windows Defender\\Scans\\mpenginedb.db-shm",
+                    "C:\\ProgramData\\Microsoft\\Windows Defender\\Scans\\mpenginedb.db-wal",
+                    "C:\\ProgramData\\Microsoft\\Windows Defender\\Support\\MpWppTracing-20251010-122221-00000003-fffffffeffffffff.bin",
+                    "C:\\Windows\\System32\\LogFiles\\WMI\\LwtNetLog.etl",
+                    "C:\\Windows\\System32\\LogFiles\\WMI\\NetCore.etl",
+                    "C:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-Known Folders API Service.evtx",
+                    "C:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-LiveId%4Operational.evtx",
+                    "C:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-PushNotification-Platform%4Operational.evtx",
+                    "C:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-Store%4Operational.evtx",
+                    "C:\\Windows\\System32\\winevt\\Logs\\Microsoft-Windows-WMI-Activity%4Operational.evtx",
+                    "C:\\Windows\\System32\\winevt\\Logs\\System.evtx"
+                ],
+                "deleted_files": []
+            },
+            "registry_changes": {
+                "new_keys": []
+            },
+            "network_activity": {
+                "connections": []
+            }
+        },
+        "verdict_score": 8,
+        "verdict": "Malicious",
+        "confidence": 80,
+        "rationale": [
+            "Missing/Invalid signature (+2): No Authenticode present",
+            "Suspicious strings/imports (+2): 2 hits",
+            "VT malicious >=5 (+4): 55"
+        ],
+        "indicator_breakdown": [
+            {
+                "indicator": "Missing/Invalid signature",
+                "weight": 2,
+                "evidence": "No Authenticode present"
+            },
+            {
+                "indicator": "Suspicious strings/imports",
+                "weight": 2,
+                "evidence": "2 hits"
+            },
+            {
+                "indicator": "VT malicious >=5",
+                "weight": 4,
+                "evidence": 55
+            }
+        ]
+    }
+}

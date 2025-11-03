@@ -1,0 +1,26 @@
+{
+  "thresholds": {
+    "benign_max": 2,
+    "pua_max": 4,
+    "suspicious_max": 6
+  },
+  "weights": {
+    "static": {
+      "missing_or_invalid_signature": 2,
+      "pe_anomaly": 2,
+      "packed_high_entropy_section": 1,
+      "suspicious_imports_or_strings": 2,
+      "upx_or_packer": 2
+    },
+    "vt": {
+      "suspicious_any": 1,
+      "malicious_1_to_4": 2,
+      "malicious_5_plus": 4
+    },
+    "dynamic": {
+      "autorun_persistence": 3,
+      "drops_to_system_locations": 2,
+      "external_network": 1
+    }
+  }
+}
